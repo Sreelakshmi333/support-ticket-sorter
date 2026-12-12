@@ -15,6 +15,7 @@ Paste a customer message. The app shows:
 ![Sign up message](shot1.png)
 ![Angry message](shot2.png)
 ![Shipping address message](shot3.png)
+![Needs human check: the model was unsure and wrong here, but it warned the agent](shot4.png)
 
 ## Why
 Support teams get thousands of messages a day. Sorting them by hand is slow,
