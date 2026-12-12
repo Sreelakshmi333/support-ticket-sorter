@@ -12,9 +12,9 @@ Paste a customer message. The app shows:
 - **Confidence**, and a **"Needs human check"** warning when it is below 70%
 - An editable **draft reply** for the support agent
 
-![Angry message](shot1.png)
-![Sign up message](shot2.png)
-![Needs human check](shot3.png)
+![Sign up message](shot1.png)
+![Angry message](shot2.png)
+![Shipping address message](shot3.png)
 
 ## Why
 Support teams get thousands of messages a day. Sorting them by hand is slow,
