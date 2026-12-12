@@ -24,7 +24,7 @@ and angry or urgent customers have to wait. This tool sorts a message in about a
 1. **Data:** Bitext customer support dataset (26,872 messages, 27 types, made by a computer), from Hugging Face. License: CDLA-Sharing-1.0.
 2. **Baseline:** TF-IDF + Logistic Regression.
 3. **Main model:** DistilBERT, fine-tuned for 27 types.
-4. **Messy text fix:** I added messy copies of 8,000 training messages (typos, "u", "pls") and about 130 messages I wrote myself.
+4. **Messy text fix:** I added messy copies of 8,000 training messages (typos, "u", "pls") and about 110 messages I wrote myself.
 5. **Urgency and mood:** simple rules (word lists and message type). They are not learned by a model.
 6. **Draft replies:** templates for each type, with blanks for the agent to fill.
 7. **App:** Streamlit. The model is stored on Hugging Face, and the code is on GitHub.
@@ -34,7 +34,7 @@ and angry or urgent customers have to wait. This tool sorts a message in about a
 |---|---|
 | Logistic Regression, clean test (5,375 messages) | 99.5% |
 | DistilBERT (final), clean test (5,375 messages) | 99.87% |
-| My hand-written messy set B (20 messages), as I improved the training | 13/20, then 17/20, then 19/20 |
+| My hand-written messy test (20 messages), after each round of improving the training |
 
 ## Known limits (please read)
 - The data is **made by a computer**. Real tickets are messier, so the clean scores are too high.
