@@ -1,0 +1,36 @@
+{
+ "replies": {
+  "cancel_order": "I can help you cancel your order. Please share your order number, and I will start the cancellation.",
+  "change_order": "I can help you change your order. Please share your order number and what you want to change.",
+  "change_shipping_address": "I can update the shipping address. Please share your order number and the new full address.",
+  "check_cancellation_fee": "Let me check the cancellation fee for you. Please share your order number so I can see the exact amount.",
+  "check_invoice": "I can help you check your invoice. Please share your order number, and I will look at the details.",
+  "check_payment_methods": "We accept these payment methods: [list payment methods]. Tell me which one you prefer, and I will guide you.",
+  "check_refund_policy": "Here is our refund policy: [paste policy text or link]. If you want a refund for a specific order, please share the order number.",
+  "complaint": "Thank you for telling us about this. I have noted your complaint and will look into it. Please share your order number so I can check the details.",
+  "contact_customer_service": "You have reached customer service. Please tell me how I can help, and share your order number if you have one.",
+  "contact_human_agent": "I am connecting you to a human agent now. Please keep your order number ready.",
+  "create_account": "I can help you create an account. Please use the Sign Up page: [sign-up link]. Tell me if you get stuck at any step.",
+  "delete_account": "I can help you delete your account. Please confirm the email address on the account. Note: [mention what happens to the data and order history].",
+  "delivery_options": "We offer these delivery options: [list options]. Tell me your address, and I can suggest the best one.",
+  "delivery_period": "Delivery usually takes [number] days, depending on your location. Please share your pin code for a better estimate.",
+  "edit_account": "I can help you update your account details. Please tell me what you would like to change.",
+  "get_invoice": "I can send you your invoice. Please share your order number and the email used for the order.",
+  "get_refund": "I am sorry the order did not work out. I can help with your refund. Please share your order number and the reason.",
+  "newsletter_subscription": "I can update your email preferences. Please confirm your email address and tell me if you want to subscribe or unsubscribe.",
+  "payment_issue": "I am sorry about the payment problem. Please share your order number, the amount, and the payment method, and I will check it right away.",
+  "place_order": "I can help you place your order. Please tell me which item you want, and I will guide you.",
+  "recover_password": "I can help you get back into your account. Please use the Forgot Password link: [reset link]. If you do not get the email, tell me and I will check.",
+  "registration_problems": "I am sorry you are having trouble signing up. Please tell me what error you see and the email you used.",
+  "review": "Thank you for wanting to share your feedback. You can write a review here: [review link].",
+  "set_up_shipping_address": "I can help you add a shipping address. Please share the full address and pin code.",
+  "switch_account": "I can help you switch to a different account. Please tell me which account you want to use.",
+  "track_order": "I can check your order status. Please share your order number, and I will tell you where it is.",
+  "track_refund": "I can check your refund status. Please share your order number, and I will find out where your refund is."
+ },
+ "openers": {
+  "Angry": "I am really sorry about this experience, and I understand your frustration.",
+  "Upset": "I am sorry for the trouble. I will help you right away.",
+  "Calm": "Hello, thank you for contacting us."
+ }
+}
